@@ -1,0 +1,1 @@
+#Painel free de otimizaçao
